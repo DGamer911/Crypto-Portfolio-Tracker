@@ -8,3 +8,5 @@ function AddNewHoldings() {
         </div>
     );
 }
+
+export default AddNewHoldings;
