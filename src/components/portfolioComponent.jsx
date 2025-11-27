@@ -11,7 +11,7 @@ import { allStyles } from "../styles/style";
 import { holdings } from "../data/crypto data";
 
 
-export default function PortfolioComponent({onDelete, onEdit }) {
+function PortfolioComponent({onDelete, onEdit }) {
     const [searchTerm, setSearchTerm] = useState("");
 
 
@@ -242,3 +242,5 @@ export default function PortfolioComponent({onDelete, onEdit }) {
         </>
     );
 }
+
+export default PortfolioComponent;

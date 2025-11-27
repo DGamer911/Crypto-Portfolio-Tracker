@@ -3,7 +3,7 @@ import { allStyles } from '../styles/style'
 import NavigationBar from '../components/NavigationBar'
 import MainContent from '../components/mainCards'
 import { holdings } from '../data/crypto data'
-import PortfolioComponent from '../components/PortfolioComponent'
+import PortfolioComponent from '../components/portfolioComponent'
 
 function CryptoDashboard() {
   const [currentPage, setCurrentPage] = useState("dashboard");
